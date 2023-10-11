@@ -1,4 +1,4 @@
-Inro
+
 I met Dave at the AI Engineering Summit. Like many others in the hall, he was born 23 years ago as investors were incentivizing an increase in the developer population to scale the internet, boost their portfolio returns, and, as a result, elevate the Nasdaq index.
 
 His mother ended a relationship with an alpha male to fall in love with his father, a humble engineer. Her utility function had priced in the rising salaries and social currency of developers, as investors injected money into dot-com startups to hire them. This scenario mirrors how the subtle hero of Harry Potter defeated the alpha, Conan the Barbarian, in the dating market.
