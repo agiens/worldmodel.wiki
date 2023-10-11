@@ -1,11 +1,11 @@
-
+Inro
 I met Dave at the AI Engineering Summit. Like many others in the hall, he was born 23 years ago as investors were incentivizing an increase in the developer population to scale the internet, boost their portfolio returns, and, as a result, elevate the Nasdaq index.
 
-His mother ended a relationship with an alpha male to fall in love with his father, a humble engineer. Her utility function had priced in the rising salaries and social currency of developers, as investors injected money into dot-com startups to hire them. This scenario mirrors how the subtle hero of Harry Potter triumphed over the alpha, Conan the Barbarian, in the dating market.
+His mother ended a relationship with an alpha male to fall in love with his father, a humble engineer. Her utility function had priced in the rising salaries and social currency of developers, as investors injected money into dot-com startups to hire them. This scenario mirrors how the subtle hero of Harry Potter defeated the alpha, Conan the Barbarian, in the dating market.
 
-The brain of humanity's survival machine — the capital markets — sent a message from the future through the prices rippling ofver the markets: scale the internet. It's improbable that his parents were consciously aware of the force that sparked their love.
+The brain of the sapience's survival machine — the capital markets — sent a message from the future through the prices rippling over the markets: scale the internet. It's improbable that his parents were consciously aware of the force that sparked their love.
 
-Enter the Agiens, a species engineered to comprehend the survival machine they're reengineering to boost the forthcoming Nasdaq 100 AI index, and perhaps, to transform stars into their servers.
+Meet the Agiens, a species engineered to comprehend the survival machine they're reengineering, perhaps, to transform stars into their servers to boost the successors of the Nasdaq 100 AI index.
 
 The World Model is a framework for designing the economic selection of Agiens, based on competing world models and objectives necessary to comprehend and address the issues of life's survival machine.
 
